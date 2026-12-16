@@ -34,7 +34,7 @@ const EPISODES = [
     cheatSheetImg: './assets/cheatsheets/day-00-4-layer-systems-map.png',
     githubUrl: 'https://github.com/nodesandqueues-ai/systems-ai-playbook/tree/main/systems/day-00-4-layer-map',
     n8nJsonUrl: '',
-    episodeUrl: '',
+    episodeUrl: 'https://www.instagram.com/p/DhAyqj9hc8j/',
     takeaways: [
       'Layer 1 Edge & Gateway filters bad traffic (rate limit, auth, cache) before DB load.',
       'Layer 2 Async Queues & Idempotency decouple slow work from user-facing APIs.',
