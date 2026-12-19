@@ -46,7 +46,7 @@
       <p>
         <a href="https://www.instagram.com/p/DhAyqj9hc8j/"><strong>▶ Watch Reel on Instagram</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://nodesandqueues-ai.pages.dev/?q=START"><strong>🗺️ Open on Live Hub (<code>?q=START</code>)</strong></a>
+        <a href="https://nodesandqueues-ai.pages.dev/?q=START"><strong>🗺️ Open on Live Hub</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/nodesandqueues-ai/systems-ai-playbook/tree/main/systems/day-00-4-layer-map"><strong>💻 Python Simulation</strong></a>
       </p>
